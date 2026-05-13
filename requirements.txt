@@ -1,0 +1,7 @@
+flask
+openai-whisper
+torch
+librosa
+noisereduce
+soundfile
+language-tool-python

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Noise Resilient Speech-to-Text</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎤 Noise Resilient Speech-to-Text</h1>
+    <p class="subtitle">Convert speech into text using our platform.</p>
+
+    <div class="upload-box">
+
+        <input type="file" id="audioFile" accept="audio/*">
+        <br><br>
+
+        <button onclick="uploadAudio()">Upload & Transcribe</button>
+
+        <div class="divider">OR</div>
+
+        <button id="recordBtn">🎙 Start Recording</button>
+        <button id="stopBtn" disabled>⏹ Stop Recording</button>
+
+        <p id="recordingStatus" class="recording-status" style="display:none;">
+            🔴 Recording...
+        </p>
+
+        <div id="recordedAudioContainer" style="display:none; margin-top:15px;">
+            <audio id="recordedAudio" controls></audio>
+            <br><br>
+            <button onclick="uploadRecording()">Upload Recording</button>
+        </div>
+
+    </div>
+
+    <div class="result-box">
+
+        <h3>Detected Language</h3>
+        <p id="language">--</p>
+
+        <h3>Transcription</h3>
+        <p id="result">Your transcription will appear here...</p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
